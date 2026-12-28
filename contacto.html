@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Inicio | Víctor Rodríguez Ortiz</title>
+  <title>Contacto | Víctor Rodríguez Ortiz</title>
   <meta name="description"
     content="Portfolio de Víctor Rodríguez Ortiz, estudiante de Ingeniería Informática y Matemática Aplicada especializado en IA, ciencia de datos y web.">
   <link rel="canonical" href="https://victorrodriguezortiz.github.io/Portfolio/">
@@ -16,45 +16,52 @@
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-  <a href="#contenido">Saltar al contenido</a>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
 
-  <header>
-    <a href="index.html">
-      <img src="img/logo.svg" alt="Logotipo de Víctor Rodríguez Ortiz" width="60" height="30">
-    </a>
-    <h1>Víctor Rodríguez Ortiz</h1>
-    <p>Estudiante de Ingeniería Informática y Matemática Aplicada al Análisis de Datos, Desarrollo Web y de Apps</p>
-    <nav aria-label="Navegación principal">
-      <ul>
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="proyectos.html">Proyectos</a></li>
-        <li><a href="sobre-mi.html">Sobre mí</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-      </ul>
-    </nav>
+  <header class="cabecera">
+    <div class="contenedor cabecera-contenido">
+      <div class="marca">
+        <a href="index.html">
+          <img src="img/logo.svg" alt="Logotipo de Víctor Rodríguez Ortiz" width="60" height="30">
+        </a>
+        <div class="marca-texto">
+          <h1 class="titulo-sitio">Víctor Rodríguez Ortiz</h1>
+          <p class="subtitulo-sitio">Estudiante de Ingeniería Informática y Matemática Aplicada al Análisis de Datos, Desarrollo Web y de Apps</p>
+        </div>
+      </div>
+      <nav class="navegacion" aria-label="Navegación principal">
+        <ul class="menu-principal">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="proyectos.html">Proyectos</a></li>
+          <li><a href="sobre-mi.html">Sobre mí</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main id="contenido" tabindex="-1">
+  <main id="contenido" class="contenedor principal" tabindex="-1">
     <h1>Contacto</h1>
 
-    <form method="post" action="#">
+    <form class="formulario" method="post" action="#">
       <fieldset>
         <legend>Tus datos</legend>
 
-        <p>
-          <label for="nombre">Nombre completo (obligatorio):</label>
+        <p class="campo-grupo">
+          <label class="obligatorio" for="nombre">Nombre completo (obligatorio):</label>
           <input type="text" id="nombre" name="nombre" required minlength="2" maxlength="60" autocomplete="name">
         </p>
 
-        <p>
-          <label for="email">Correo electrónico (obligatorio):</label>
+        <p class="campo-grupo">
+          <label class="obligatorio" for="email">Correo electrónico (obligatorio):</label>
           <input type="email" id="email" name="email" required autocomplete="email">
         </p>
 
-        <p>
+        <p class="campo-grupo">
           <label for="organizacion">Empresa u organización (opcional):</label>
           <input type="text" id="organizacion" name="organizacion" autocomplete="organization">
         </p>
@@ -63,8 +70,8 @@
       <fieldset>
         <legend>Tu proyecto</legend>
 
-        <p>
-          <label for="tipo-proyecto">Tipo de proyecto (obligatorio):</label>
+        <p class="campo-grupo">
+          <label class="obligatorio" for="tipo-proyecto">Tipo de proyecto (obligatorio):</label>
           <select id="tipo-proyecto" name="tipo_proyecto" required>
             <option value="">Elige un tipo</option>
             <optgroup label="Desarrollo Web">
@@ -109,16 +116,16 @@
           <label for="servicio-backend">Desarrollo Back-end</label>
         </fieldset>
 
-        <p>
-          <label for="fecha-inicio">Fecha estimada de inicio (obligatorio):</label>
+        <p class="campo-grupo">
+          <label class="obligatorio" for="fecha-inicio">Fecha estimada de inicio (obligatorio):</label>
           <input type="date" id="fecha-inicio" name="fecha_inicio" required min="2026-10-15">
         </p>
 
-        <p>
-          <label for="mensaje">Mensaje (obligatorio):</label>
+        <p class="campo-grupo">
+          <label class="obligatorio" for="mensaje">Mensaje (obligatorio):</label>
           <textarea id="mensaje" name="mensaje" rows="5" maxlength="500" required
             aria-describedby="ayuda-mensaje"></textarea>
-          <small id="ayuda-mensaje">Cuéntame qué necesitas y para cuándo (máximo 500 caracteres).</small>
+          <small class="mensaje-ayuda" id="ayuda-mensaje">Cuéntame qué necesitas y para cuándo (máximo 500 caracteres).</small>
         </p>
       </fieldset>
 
@@ -134,56 +141,60 @@
           <label for="respuesta-telefono">Teléfono</label>
         </fieldset>
 
-        <p>
+        <p class="campo-grupo">
           <label for="telefono">Teléfono de contacto (opcional):</label>
           <input type="tel" id="telefono" name="telefono" pattern="[6-9][0-9]{8}"
             title="Introduce un número de 9 cifras que empiece por 6, 7, 8 o 9 (sin espacios ni prefijos)."
             autocomplete="tel">
         </p>
 
-        <p>
+        <p class="campo-grupo">
           <input type="checkbox" id="privacidad" name="privacidad" required>
-          <label for="privacidad">Acepto la política de privacidad y el tratamiento de mis datos personales
+          <label class="obligatorio" for="privacidad">Acepto la política de privacidad y el tratamiento de mis datos personales
             (obligatorio).</label>
         </p>
       </fieldset>
 
-      <p>
-        <button type="submit">Enviar mensaje</button>
-        <button type="reset">Borrar</button>
+      <p class="acciones-formulario">
+        <button class="btn" type="submit">Enviar mensaje</button>
+        <button class="btn btn-secundario" type="reset">Borrar</button>
       </p>
     </form>
   </main>
 
-  <footer>
-    <h2>Contacto y redes</h2>
-    <address>
-      <a href="mailto:victorrodriguezortiz04@gmail.com">
-        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-          <path
-            d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
-        </svg>
-        victorrodriguezortiz04@gmail.com
-      </a>
-    </address>
-    <p>
-      <a href="https://github.com/Victorrodriguezortiz" target="_blank" rel="noopener">
-        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-          <path
-            d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z" />
-        </svg>
-        GitHub
-      </a>
-      |
-      <a href="https://www.linkedin.com/in/víctor-rodríguez-ortiz-9b6664252" target="_blank" rel="noopener">
-        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-          <path
-            d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
-        </svg>
-        LinkedIn
-      </a>
-    </p>
-    <p><small>&copy; 2026 Víctor Rodríguez Ortiz. Todos los derechos reservados.</small></p>
+  <footer class="pie">
+    <div class="contenedor pie-contenido">
+      <div class="pie-enlaces">
+        <h2>Contacto y redes</h2>
+        <address>
+          <a href="mailto:victorrodriguezortiz04@gmail.com">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
+            </svg>
+            victorrodriguezortiz04@gmail.com
+          </a>
+        </address>
+        <p class="pie-redes">
+          <a href="https://github.com/Victorrodriguezortiz" target="_blank" rel="noopener">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z" />
+            </svg>
+            GitHub
+          </a>
+          |
+          <a href="https://www.linkedin.com/in/víctor-rodríguez-ortiz-9b6664252" target="_blank" rel="noopener">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+            </svg>
+            LinkedIn
+          </a>
+        </p>
+      </div>
+      <p class="pie-copy"><small>&copy; 2026 Víctor Rodríguez Ortiz. Todos los derechos reservados.</small></p>
+    </div>
   </footer>
 </body>
 

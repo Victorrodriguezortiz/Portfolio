@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Inicio | Víctor Rodríguez Ortiz</title>
+  <title>Proyectos | Víctor Rodríguez Ortiz</title>
   <meta name="description"
     content="Portfolio de Víctor Rodríguez Ortiz, estudiante de Ingeniería Informática y Matemática Aplicada especializado en IA, ciencia de datos y web.">
   <link rel="canonical" href="https://victorrodriguezortiz.github.io/Portfolio/">
@@ -16,32 +16,39 @@
   <link rel="icon" type="image/png" href="img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-  <a href="#contenido">Saltar al contenido</a>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
 
-  <header>
-    <a href="index.html">
-      <img src="img/logo.svg" alt="Logotipo de Víctor Rodríguez Ortiz" width="60" height="30">
-    </a>
-    <h1>Víctor Rodríguez Ortiz</h1>
-    <p>Estudiante de Ingeniería Informática y Matemática Aplicada al Análisis de Datos, Desarrollo Web y de Apps</p>
-    <nav aria-label="Navegación principal">
-      <ul>
-        <li><a href="index.html">Inicio</a></li>
-        <li><a href="proyectos.html">Proyectos</a></li>
-        <li><a href="sobre-mi.html">Sobre mí</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-      </ul>
-    </nav>
+  <header class="cabecera">
+    <div class="contenedor cabecera-contenido">
+      <div class="marca">
+        <a href="index.html">
+          <img src="img/logo.svg" alt="Logotipo de Víctor Rodríguez Ortiz" width="60" height="30">
+        </a>
+        <div class="marca-texto">
+          <h1 class="titulo-sitio">Víctor Rodríguez Ortiz</h1>
+          <p class="subtitulo-sitio">Estudiante de Ingeniería Informática y Matemática Aplicada al Análisis de Datos, Desarrollo Web y de Apps</p>
+        </div>
+      </div>
+      <nav class="navegacion" aria-label="Navegación principal">
+        <ul class="menu-principal">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="proyectos.html">Proyectos</a></li>
+          <li><a href="sobre-mi.html">Sobre mí</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main id="contenido" tabindex="-1">
+  <main id="contenido" class="contenedor principal" tabindex="-1">
     <h1>Proyectos</h1>
 
-    <nav aria-label="Categorías de proyectos">
-      <ul>
+    <nav class="navegacion-categorias" aria-label="Categorías de proyectos">
+      <ul class="menu-principal">
         <li><a href="#universidad">Universidad</a></li>
         <li><a href="#practicas">Prácticas</a></li>
         <li><a href="#personales">Proyectos personales</a></li>
@@ -50,161 +57,167 @@
 
     <section id="universidad">
       <h2>Universidad</h2>
+      <div class="proyectos">
 
-      <article class="proyecto" id="epanet" data-anio="2025" data-tecnologia="Python">
-        <h3>EPANET: Predicción de la demanda eléctrica</h3>
-        <figure>
-          <img src="img/epanet.webp" alt="Captura del proyecto EPANET" width="400" height="140">
-          <figcaption>Análisis de la demanda eléctrica y detección de anomalías.</figcaption>
-        </figure>
-        <p>
-          Proyecto de análisis de datos para predecir la demanda eléctrica y detectar diferencias entre la demanda real
-          y la programada. Aprendí a entrenar modelos predictivos, evaluar sus resultados y representar los datos en
-          Power BI.
-        </p>
-        <ul>
-          <li>Python</li>
-          <li>SQL y MySQL</li>
-          <li>Power BI</li>
-          <li>Machine Learning</li>
-        </ul>
-      </article>
+        <article class="tarjeta-proyecto proyecto" id="epanet" data-anio="2025" data-tecnologia="Python">
+          <h3>EPANET: Predicción de la demanda eléctrica</h3>
+          <figure>
+            <img src="img/epanet.webp" alt="Captura del proyecto EPANET" width="400" height="140">
+            <figcaption>Análisis de la demanda eléctrica y detección de anomalías.</figcaption>
+          </figure>
+          <p>
+            Proyecto de análisis de datos para predecir la demanda eléctrica y detectar diferencias entre la demanda real
+            y la programada. Aprendí a entrenar modelos predictivos, evaluar sus resultados y representar los datos en
+            Power BI.
+          </p>
+          <ul class="etiquetas">
+            <li>Python</li>
+            <li>SQL y MySQL</li>
+            <li>Power BI</li>
+            <li>Machine Learning</li>
+          </ul>
+        </article>
 
-      <article id="meteorologia" class="proyecto" data-anio="2026" data-tecnologia="Python">
-        <h3>Detección de fenómenos meteorológicos extremos</h3>
-        <figure>
-          <img src="img/meteorologia.webp" alt="Visualización de datos meteorológicos para detectar fenómenos extremos"
-            width="400" height="257" loading="lazy">
-          <figcaption>Análisis de variables meteorológicas para anticipar episodios extremos.</figcaption>
-        </figure>
-        <p>
-          Trabajo centrado en la detección temprana de fenómenos meteorológicos extremos mediante técnicas de
-          aprendizaje automático. El objetivo es analizar variables meteorológicas históricas, identificar patrones
-          asociados a eventos extremos y estudiar la capacidad predictiva de distintos modelos. Además se realiza un
-          dashboard interactivo para visualizar los resultados y facilitar la interpretación de los modelos.
-        </p>
-        <p>Tecnologías utilizadas:</p>
-        <ul>
-          <li>Python</li>
-          <li>Pandas y NumPy</li>
-          <li>Xarray para datos meteorológicos multidimensionales</li>
-          <li>Streamlit</li>
-          <li>Scikit-learn</li>
-        </ul>
-        <p>
-          <a href="https://github.com/Victorrodriguezortiz/Deteccion_Fenomenos_Meteorologicos_Extremos" target="_blank"
-            rel="noopener">
-            Ver repositorio del proyecto
-          </a>
-        </p>
-      </article>
+        <article id="meteorologia" class="tarjeta-proyecto proyecto" data-anio="2026" data-tecnologia="Python">
+          <h3>Detección de fenómenos meteorológicos extremos</h3>
+          <figure>
+            <img src="img/meteorologia.webp" alt="Visualización de datos meteorológicos para detectar fenómenos extremos"
+              width="400" height="257" loading="lazy">
+            <figcaption>Análisis de variables meteorológicas para anticipar episodios extremos.</figcaption>
+          </figure>
+          <p>
+            Trabajo centrado en la detección temprana de fenómenos meteorológicos extremos mediante técnicas de
+            aprendizaje automático. El objetivo es analizar variables meteorológicas históricas, identificar patrones
+            asociados a eventos extremos y estudiar la capacidad predictiva de distintos modelos. Además se realiza un
+            dashboard interactivo para visualizar los resultados y facilitar la interpretación de los modelos.
+          </p>
+          <p>Tecnologías utilizadas:</p>
+          <ul class="etiquetas">
+            <li>Python</li>
+            <li>Pandas y NumPy</li>
+            <li>Xarray para datos meteorológicos multidimensionales</li>
+            <li>Streamlit</li>
+            <li>Scikit-learn</li>
+          </ul>
+          <p class="enlace-proyecto">
+            <a class="btn" href="https://github.com/Victorrodriguezortiz/Deteccion_Fenomenos_Meteorologicos_Extremos" target="_blank"
+              rel="noopener">
+              Ver repositorio del proyecto
+            </a>
+          </p>
+        </article>
 
-      <article id="lumina" class="proyecto en-curso" data-anio="2026" data-tecnologia="IoT">
-        <h3>Lumina: Sistema de Supervisión IoT <mark>En curso</mark></h3>
-        <figure>
-          <img src="img/lumina.webp" alt="Captura del proyecto Lumina" width="400" height="250" loading="lazy">
-          <figcaption>Plataforma de supervisión IoT para supermercados y aparcamientos.</figcaption>
-        </figure>
-        <p>
-          Diseño e implementación de un sistema de supervisión IoT para establecimientos comerciales y aparcamientos.
-          Integra sensores de distancia ultrasónicos, conteo de aforo por infrarrojos, control de temperatura con
-          histéresis y cámaras ESP32-CAM. Este proyecto me permite aprender a diseñar arquitecturas IoT desacopladas,
-          gestionar datos en JSON y coordinar tareas mediante metodologías ágiles.
-        </p>
-        <p>Tecnologías utilizadas:</p>
-        <ul>
-          <li>ESP32 (C++ y Arduino)</li>
-          <li>Python 3.13, NiceGUI y FastAPI</li>
-          <li>Sensores DHT22, HC-SR04 y FC-51</li>
-          <li>Almacenamiento local en JSON</li>
-          <li>Scrum y Jira</li>
-        </ul>
-        <p>
-          <a href="https://github.com/laurapovedan22/proyecto_informatica" target="_blank" rel="noopener">
-            Ver repositorio del proyecto
-          </a>
-        </p>
-      </article>
+        <article id="lumina" class="tarjeta-proyecto proyecto en-curso proyecto-destacado" data-anio="2026" data-tecnologia="IoT">
+          <h3>Lumina: Sistema de Supervisión IoT <mark class="insignia">En curso</mark></h3>
+          <figure>
+            <img src="img/lumina.webp" alt="Captura del proyecto Lumina" width="400" height="250" loading="lazy">
+            <figcaption>Plataforma de supervisión IoT para supermercados y aparcamientos.</figcaption>
+          </figure>
+          <p>
+            Diseño e implementación de un sistema de supervisión IoT para establecimientos comerciales y aparcamientos.
+            Integra sensores de distancia ultrasónicos, conteo de aforo por infrarrojos, control de temperatura con
+            histéresis y cámaras ESP32-CAM. Este proyecto me permite aprender a diseñar arquitecturas IoT desacopladas,
+            gestionar datos en JSON y coordinar tareas mediante metodologías ágiles.
+          </p>
+          <p>Tecnologías utilizadas:</p>
+          <ul class="etiquetas">
+            <li>ESP32 (C++ y Arduino)</li>
+            <li>Python 3.13, NiceGUI y FastAPI</li>
+            <li>Sensores DHT22, HC-SR04 y FC-51</li>
+            <li>Almacenamiento local en JSON</li>
+            <li>Scrum y Jira</li>
+          </ul>
+          <p class="enlace-proyecto">
+            <a class="btn" href="https://github.com/laurapovedan22/proyecto_informatica" target="_blank" rel="noopener">
+              Ver repositorio del proyecto
+            </a>
+          </p>
+        </article>
+      </div>
     </section>
 
     <section id="practicas">
       <h2>Prácticas</h2>
+      <div class="proyectos">
 
-      <article class="proyecto" id="naphtha" data-anio="2026" data-tecnologia="Python">
-        <h3>Predicción del Spread E/W de Naphtha</h3>
-        <figure>
-          <img src="img/spread_naphtha.webp" alt="Gráfico de predicción temporal del spread East-West de naphtha"
-            width="400" height="149" loading="lazy">
-          <figcaption>Predicción de series temporales y análisis de dinámicas de arbitraje del spread E/W de naphtha.
-          </figcaption>
-        </figure>
-        <p>
-          Proyecto de análisis predictivo centrado en estimar la evolución del diferencial de precios este-oeste
-          (East/West spread) de la nafta. Se utilizan modelos de series temporales y técnicas de aprendizaje automático
-          para identificar patrones en los datos y apoyar la toma de decisiones relacionadas con el arbitraje comercial.
-        </p>
-        <p>Tecnologías utilizadas:</p>
-        <ul>
-          <li>Python</li>
-          <li>Pandas y NumPy</li>
-          <li>Series temporales</li>
-          <li>Machine Learning</li>
-        </ul>
-      </article>
+        <article class="tarjeta-proyecto proyecto" id="naphtha" data-anio="2026" data-tecnologia="Python">
+          <h3>Predicción del Spread E/W de Naphtha</h3>
+          <figure>
+            <img src="img/spread_naphtha.webp" alt="Gráfico de predicción temporal del spread East-West de naphtha"
+              width="400" height="149" loading="lazy">
+            <figcaption>Predicción de series temporales y análisis de dinámicas de arbitraje del spread E/W de naphtha.
+            </figcaption>
+          </figure>
+          <p>
+            Proyecto de análisis predictivo centrado en estimar la evolución del diferencial de precios este-oeste
+            (East/West spread) de la nafta. Se utilizan modelos de series temporales y técnicas de aprendizaje automático
+            para identificar patrones en los datos y apoyar la toma de decisiones relacionadas con el arbitraje comercial.
+          </p>
+          <p>Tecnologías utilizadas:</p>
+          <ul class="etiquetas">
+            <li>Python</li>
+            <li>Pandas y NumPy</li>
+            <li>Series temporales</li>
+            <li>Machine Learning</li>
+          </ul>
+        </article>
 
-      <article class="proyecto" id="graphrag" data-anio="2026" data-tecnologia="Python">
-        <h3>GraphRAG: Anonimización de datos y consultas sobre grafos</h3>
-        <figure>
-          <img src="img/graphrag.webp"
-            alt="Esquema ilustrativo de un sistema GraphRAG conectado a una base de datos de grafos" width="400"
-            height="250" loading="lazy">
-          <figcaption>Aplicación de GraphRAG para consultar información mediante lenguaje natural.</figcaption>
-        </figure>
-        <p>
-          Colaboración en proyectos basados en tecnologías GraphRAG, relacionados con información de clientes y
-          documentación del ámbito legal. Mi trabajo se centró en la anonimización de datos sensibles para proteger la
-          privacidad y en mejorar el determinismo del LLM en las consultas generadas a partir de lenguaje natural hacia
-          Cypher.
-        </p>
-        <p>Tecnologías y áreas de trabajo:</p>
-        <ul>
-          <li>Python</li>
-          <li>GraphRAG y modelos de lenguaje</li>
-          <li>Cypher y Neo4j</li>
-          <li>Anonimización y protección de datos</li>
-          <li>Procesamiento de lenguaje natural (NLP)</li>
-        </ul>
-      </article>
+        <article class="tarjeta-proyecto proyecto" id="graphrag" data-anio="2026" data-tecnologia="Python">
+          <h3>GraphRAG: Anonimización de datos y consultas sobre grafos</h3>
+          <figure>
+            <img src="img/graphrag.webp"
+              alt="Esquema ilustrativo de un sistema GraphRAG conectado a una base de datos de grafos" width="400"
+              height="250" loading="lazy">
+            <figcaption>Aplicación de GraphRAG para consultar información mediante lenguaje natural.</figcaption>
+          </figure>
+          <p>
+            Colaboración en proyectos basados en tecnologías GraphRAG, relacionados con información de clientes y
+            documentación del ámbito legal. Mi trabajo se centró en la anonimización de datos sensibles para proteger la
+            privacidad y en mejorar el determinismo del LLM en las consultas generadas a partir de lenguaje natural hacia
+            Cypher.
+          </p>
+          <p>Tecnologías y áreas de trabajo:</p>
+          <ul class="etiquetas">
+            <li>Python</li>
+            <li>GraphRAG y modelos de lenguaje</li>
+            <li>Cypher y Neo4j</li>
+            <li>Anonimización y protección de datos</li>
+            <li>Procesamiento de lenguaje natural (NLP)</li>
+          </ul>
+        </article>
+      </div>
     </section>
 
     <section id="personales">
       <h2>Proyectos personales</h2>
+      <div class="proyectos">
 
-      <article class="proyecto" id="glp" data-anio="2026" data-tecnologia="Python">
-        <h3>Análisis predictivo del coste del transporte marítimo de GLP</h3>
-        <figure>
-          <img src="img/glp.webp" alt="Análisis de variables relacionadas con el transporte marítimo de GLP" width="400"
-            height="250" loading="lazy">
-          <figcaption>Estudio de variables para analizar la viabilidad de predecir un índice de transporte marítimo de
-            GLP.</figcaption>
-        </figure>
-        <p>
-          Proyecto de análisis de datos centrado en estudiar la viabilidad de predecir un índice relacionado con el
-          transporte marítimo de gas licuado de petróleo (GLP) en la ruta entre el golfo de Estados Unidos y Japón,
-          explorando variables clave para apoyar decisiones comerciales.
-        </p>
-        <p>Tecnologías utilizadas:</p>
-        <ul>
-          <li>Python</li>
-          <li>Pandas y NumPy</li>
-          <li>Análisis exploratorio de datos</li>
-          <li>Machine Learning</li>
-          <li>Análisis de series temporales</li>
-        </ul>
-      </article>
+        <article class="tarjeta-proyecto proyecto" id="glp" data-anio="2026" data-tecnologia="Python">
+          <h3>Análisis predictivo del coste del transporte marítimo de GLP</h3>
+          <figure>
+            <img src="img/glp.webp" alt="Análisis de variables relacionadas con el transporte marítimo de GLP" width="400"
+              height="250" loading="lazy">
+            <figcaption>Estudio de variables para analizar la viabilidad de predecir un índice de transporte marítimo de
+              GLP.</figcaption>
+          </figure>
+          <p>
+            Proyecto de análisis de datos centrado en estudiar la viabilidad de predecir un índice relacionado con el
+            transporte marítimo de gas licuado de petróleo (GLP) en la ruta entre el golfo de Estados Unidos y Japón,
+            explorando variables clave para apoyar decisiones comerciales.
+          </p>
+          <p>Tecnologías utilizadas:</p>
+          <ul class="etiquetas">
+            <li>Python</li>
+            <li>Pandas y NumPy</li>
+            <li>Análisis exploratorio de datos</li>
+            <li>Machine Learning</li>
+            <li>Análisis de series temporales</li>
+          </ul>
+        </article>
+      </div>
     </section>
 
-    <section id="como-trabajo">
+    <section id="como-trabajo" class="seccion">
       <h2>Cómo trabajo</h2>
       <p>
         En mis proyectos intento seguir un proceso ordenado, desde la comprensión del problema hasta la evaluación de
@@ -239,9 +252,10 @@
       </ol>
     </section>
 
-    <section id="resumen">
+    <section id="resumen" class="seccion">
       <h2>Resumen de proyectos</h2>
-      <table>
+      <div class="tabla-contenedor">
+        <table>
         <caption>Resumen de proyectos, categorías, años y tecnologías principales</caption>
         <thead>
           <tr>
@@ -295,39 +309,44 @@
             <td>6</td>
           </tr>
         </tfoot>
-      </table>
+        </table>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <h2>Contacto y redes</h2>
-    <address>
-      <a href="mailto:victorrodriguezortiz04@gmail.com">
-        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-          <path
-            d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
-        </svg>
-        victorrodriguezortiz04@gmail.com
-      </a>
-    </address>
-    <p>
-      <a href="https://github.com/Victorrodriguezortiz" target="_blank" rel="noopener">
-        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-          <path
-            d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z" />
-        </svg>
-        GitHub
-      </a>
-      |
-      <a href="https://www.linkedin.com/in/víctor-rodríguez-ortiz-9b6664252" target="_blank" rel="noopener">
-        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-          <path
-            d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
-        </svg>
-        LinkedIn
-      </a>
-    </p>
-    <p><small>&copy; 2026 Víctor Rodríguez Ortiz. Todos los derechos reservados.</small></p>
+  <footer class="pie">
+    <div class="contenedor pie-contenido">
+      <div class="pie-enlaces">
+        <h2>Contacto y redes</h2>
+        <address>
+          <a href="mailto:victorrodriguezortiz04@gmail.com">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" />
+            </svg>
+            victorrodriguezortiz04@gmail.com
+          </a>
+        </address>
+        <p class="pie-redes">
+          <a href="https://github.com/Victorrodriguezortiz" target="_blank" rel="noopener">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z" />
+            </svg>
+            GitHub
+          </a>
+          |
+          <a href="https://www.linkedin.com/in/víctor-rodríguez-ortiz-9b6664252" target="_blank" rel="noopener">
+            <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+            </svg>
+            LinkedIn
+          </a>
+        </p>
+      </div>
+      <p class="pie-copy"><small>&copy; 2026 Víctor Rodríguez Ortiz. Todos los derechos reservados.</small></p>
+    </div>
   </footer>
 </body>
 
